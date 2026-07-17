@@ -1,0 +1,5 @@
+name: MySpigotPlugin
+version: '${project.version}'
+main: com.samesama.inimc.InimcPlugin
+api-version: '1.21'
+author: kyuuni
